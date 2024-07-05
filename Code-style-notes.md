@@ -1,12 +1,12 @@
 # id для вьюшек
 ## пример
 
-search_input_ET
-clear_text_button_ET
-search_icon_IV
+- search_input_ET
+- clear_text_button_ET
+- search_icon_IV
 
-team_menu_BNV
-favorites_menu_BNV
+- team_menu_BNV
+- favorites_menu_BNV
 
 ## общие правила 
 - аббревиатуры вьюшек добавляем в конец. В айдишке указываем функционал вью-элемента и по необходимости уточнение (какой-то понятный классификатор, например menu, container, button).
