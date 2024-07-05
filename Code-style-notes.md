@@ -1,0 +1,21 @@
+# id для вьюшек
+## пример
+
+search_input_ET
+clear_text_button_ET
+search_icon_IV
+
+team_menu_BNV
+favorites_menu_BNV
+
+## общие правила 
+- аббревиатуры вьюшек добавляем в конец. В айдишке указываем функционал вью-элемента и по необходимости уточнение (какой-то понятный классификатор, например menu, container, button).
+- если вью - это часть списка или группы (пункт меню, текствью для определенного экрана и под.), можно указать название экрана (favorites, search, menu и т.д.)
+
+
+## примеры аббревиатур
+- BNV - botton_navigation_view
+- TB - tool_bar
+- ET - edit_text
+- IV - image_view
+- RV - recycle_view
