@@ -19,3 +19,8 @@ favorites_menu_BNV
 - ET - edit_text
 - IV - image_view
 - RV - recycle_view
+
+# Названия для стилей (примеры):
+
+- TextBottomNavigationView
+- TextToolBar
